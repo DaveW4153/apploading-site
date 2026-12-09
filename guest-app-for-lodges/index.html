@@ -41,21 +41,36 @@
       "logo": "https://www.apploading.co/icon-192.png",
       "image": "https://www.apploading.co/assets/img/og-home.jpg",
       "email": "dave@apploading.co",
-      "description": "An independent software developer in Cape Town building websites, apps and practical business tools that take repetitive work off a business and make life easier for its customers.",
+      "description": "A two-person software studio in Cape Town building websites, apps and practical business tools that take repetitive work off a business and make life easier for its customers.",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Cape Town",
         "addressCountry": "ZA"
       },
-      "founder": {
-        "@id": "https://www.apploading.co/#dave"
-      }
+      "founder": [
+        {
+          "@id": "https://www.apploading.co/#dave"
+        },
+        {
+          "@id": "https://www.apploading.co/#carina"
+        }
+      ]
     },
     {
       "@type": "Person",
       "@id": "https://www.apploading.co/#dave",
       "name": "Dave",
-      "jobTitle": "Independent software developer",
+      "jobTitle": "Software developer",
+      "worksFor": {
+        "@id": "https://www.apploading.co/#org"
+      },
+      "url": "https://www.apploading.co/about/"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://www.apploading.co/#carina",
+      "name": "Carina",
+      "description": "Founder of Gigster, South Africa's event talent marketplace.",
       "worksFor": {
         "@id": "https://www.apploading.co/#org"
       },
@@ -117,10 +132,10 @@
     <div>
       <p class="crumbs"><a href="/">Home</a> / Customer apps: guest app for lodges</p>
       <h1 id="h1" style="font-size:clamp(38px,5vw,66px)">A guest app that looks after your guests, <em>before, during and after the stay.</em></h1>
-      <p class="lede">A website can help win the booking. A guest companion can help look after the guest. I built a working demonstration for a bush lodge, and I can build one for yours.</p>
+      <p class="lede">A website can help win the booking. A guest companion can help look after the guest. We built a working demonstration for a bush lodge, and we can build one for yours.</p>
       <p class="small muted" style="max-width:56ch">It's shown here for a lodge, but the idea fits any business whose customers have questions before, during and after a visit: guesthouses, tour operators, venues, clinics, shops with orders to follow.</p>
       <div class="cta-row">
-        <a class="btn arrow" href="#enquire" data-track="guest-hero">Tell me about your lodge</a>
+        <a class="btn arrow" href="#enquire" data-track="guest-hero">Tell us about your lodge</a>
         <button class="btn btn-line" type="button" data-open-shots>View all six screens</button>
         <a class="btn btn-line" href="/my-stay/#demo" data-track="guest-hero-demo">Try the live demo</a>
       </div>
@@ -174,7 +189,7 @@
         <div><dt>For each booking</dt><dd>You create the guest's link with their name and dates, and send it. Today that's done in an owner screen. Later it could happen automatically from your booking system.</dd></div>
         <div><dt>During stays</dt><dd>You reply to guests on WhatsApp, as you do now. Requests for extras and questions arrive there, already written out with the guest's name and dates.</dd></div>
       </dl>
-      <p class="small muted">What this could free up for an owner is the point of the idea, but I haven't measured it, so I won't put a number on it.</p>
+      <p class="small muted">What this could free up for an owner is the point of the idea, but we haven't measured it, so we won't put a number on it.</p>
     </div>
   </div>
 </section>
@@ -186,7 +201,7 @@
     <div class="status3">
       <div class="rv"><span class="tag">Working now</span><h3>Built and working</h3><ul class="ticks"><li>A personal link for each guest, created by the host</li><li>A home screen that changes through the stay</li><li>Countdown, live forecast, sunrise, sunset and moon</li><li>Directions, drive times and a map of food, fuel and care</li><li>Emergency numbers and one-tap WhatsApp or call to the host</li><li>Calendar reminders from flight details</li><li>Wildlife passport and trip memories card</li><li>Extra requests by WhatsApp or email</li><li>English and German, and offline use once opened</li></ul></div>
       <div class="rv"><span class="tag demo">Demo only</span><h3>Sample content for now</h3><ul class="ticks"><li>The sample guest, sightings and photos</li><li>The extras menu has no real prices or availability until the host sets them</li><li>Check-in, Wi-Fi, gate access and house rules show a prompt for the host to fill in</li><li>Branding is a name and colour preview. Logo, photos and contact details come from the lodge's content file</li></ul></div>
-      <div class="rv"><span class="tag beta">Needs more work</span><h3>Needs an integration or backend</h3><ul class="ticks"><li>Importing bookings automatically from a booking system</li><li>Signed links, so guest details are not in the web address</li><li>Sending links and reminders automatically by WhatsApp or email</li><li>Letting guests upload photos to the lodge, with consent</li><li>Taking payment or confirming bookings for extras</li><li>Hosting all fonts, icons and map tiles myself</li><li>A native-speaker review of the German safety and arrival wording</li></ul></div>
+      <div class="rv"><span class="tag beta">Needs more work</span><h3>Needs an integration or backend</h3><ul class="ticks"><li>Importing bookings automatically from a booking system</li><li>Signed links, so guest details are not in the web address</li><li>Sending links and reminders automatically by WhatsApp or email</li><li>Letting guests upload photos to the lodge, with consent</li><li>Taking payment or confirming bookings for extras</li><li>Hosting all fonts, icons and map tiles ourselves</li><li>A native-speaker review of the German safety and arrival wording</li></ul></div>
     </div>
   </div>
 </section>
@@ -194,14 +209,14 @@
   <div class="wrap">
     <p class="kicker">Questions lodge owners ask</p>
     <h2 class="h2" id="g5">Straight answers.</h2>
-    <div class="faq"><details><summary>Do guests have to download anything?</summary><p>No. After a booking, the host sends the guest a personal link. It opens in the phone's browser, and guests can add it to their home screen if they like.</p></details><details><summary>Does it work without signal?</summary><p>Once it has been opened, yes. That helps where reception is poor. The weather shows the last saved forecast and says so.</p></details><details><summary>Does it connect to my booking system?</summary><p>Not yet. In the demonstration, the host creates each guest's link by hand. Importing bookings automatically needs an integration with your booking system, which I'd scope with you.</p></details><details><summary>Can guests send photos to the lodge?</summary><p>Not today. Photos guests add to their wildlife passport stay on their phone and are private by default, and sharing is their choice. Letting guests upload photos to the lodge would need a backend and clear consent, and I'd discuss that with you.</p></details><details><summary>Does it take payments?</summary><p>No. Extras such as a transfer or a braai pack are requests. They open in WhatsApp or email, and the host confirms price and availability there.</p></details><details><summary>Which languages does it support?</summary><p>English and German. A language is only listed as supported when every screen is translated, and the safety and arrival wording in German should be checked by a native speaker before launch.</p></details><details><summary>Is this only for lodges?</summary><p>No. The idea works anywhere a customer has questions before, during and after a visit: guesthouses, tour operators, venues. If you're not sure it fits, tell me about your business and I'll say honestly whether it would help.</p></details></div>
-    <p class="note-line">Interested in something similar for your own business? See <a href="/services/">what else I build</a> or <a href="/work/">more of my work</a>.</p>
+    <div class="faq"><details><summary>Do guests have to download anything?</summary><p>No. After a booking, the host sends the guest a personal link. It opens in the phone's browser, and guests can add it to their home screen if they like.</p></details><details><summary>Does it work without signal?</summary><p>Once it has been opened, yes. That helps where reception is poor. The weather shows the last saved forecast and says so.</p></details><details><summary>Does it connect to my booking system?</summary><p>Not yet. In the demonstration, the host creates each guest's link by hand. Importing bookings automatically needs an integration with your booking system, which we'd scope with you.</p></details><details><summary>Can guests send photos to the lodge?</summary><p>Not today. Photos guests add to their wildlife passport stay on their phone and are private by default, and sharing is their choice. Letting guests upload photos to the lodge would need a backend and clear consent, and we'd discuss that with you.</p></details><details><summary>Does it take payments?</summary><p>No. Extras such as a transfer or a braai pack are requests. They open in WhatsApp or email, and the host confirms price and availability there.</p></details><details><summary>Which languages does it support?</summary><p>English and German. A language is only listed as supported when every screen is translated, and the safety and arrival wording in German should be checked by a native speaker before launch.</p></details><details><summary>Is this only for lodges?</summary><p>No. The idea works anywhere a customer has questions before, during and after a visit: guesthouses, tour operators, venues. If you're not sure it fits, tell us about your business and we'll say honestly whether it would help.</p></details></div>
+    <p class="note-line">Interested in something similar for your own business? See <a href="/services/">what else we build</a> or <a href="/work/">more of our work</a>.</p>
   </div>
 </section>
 <dialog class="shots-dialog" id="shots" aria-labelledby="shots-t" closedby="any">
   <div class="sd-head"><h2 id="shots-t">The guest app, screen by screen</h2><form method="dialog"><button class="btn btn-line btn-sm" value="close">Close</button></form></div>
   <div class="sd-body">
-    <p class="sd-note">Real screens from a working demonstration I built for a bush lodge. The lodge's name, host, address, contact details and photos have been replaced with invented details and freely licensed stock photos. The guests are sample people.</p>
+    <p class="sd-note">Real screens from a working demonstration we built for a bush lodge. The lodge's name, host, address, contact details and photos have been replaced with invented details and freely licensed stock photos. The guests are sample people.</p>
     <figure><div class="phone"><img src="/assets/img/guest-prep-780.webp" srcset="/assets/img/guest-prep-390.webp 390w, /assets/img/guest-prep-780.webp 780w" sizes="(min-width:1020px) 280px, (min-width:721px) 44vw, 80vw" width="780" height="1688" alt="Guest app home screen counting down to a stay in days, hours and minutes, with a Plan your arrival button and the start of a before-you-go checklist." loading="lazy" decoding="async"></div><figcaption><b>Welcome and preparation</b>A personal link for each booking. It counts down to arrival and gives a short before-you-go checklist.</figcaption></figure><figure><div class="phone"><img src="/assets/img/guest-arrive-780.webp" srcset="/assets/img/guest-arrive-390.webp 390w, /assets/img/guest-arrive-780.webp 780w" sizes="(min-width:1020px) 280px, (min-width:721px) 44vw, 80vw" width="780" height="1688" alt="Arrival-day screen reading Today you arrive, with a tip to arrive before sunset, a Directions button and the lodge address." loading="lazy" decoding="async"></div><figcaption><b>Arrival day</b>Directions, the address, a nudge to arrive before sunset, and check-in questions that go to the host in one tap.</figcaption></figure><figure><div class="phone"><img src="/assets/img/guest-stay-780.webp" srcset="/assets/img/guest-stay-390.webp 390w, /assets/img/guest-stay-780.webp 780w" sizes="(min-width:1020px) 280px, (min-width:721px) 44vw, 80vw" width="780" height="1688" alt="During-stay screen reading Day 2 of 4, with a Log a sighting button and a five-day weather forecast." loading="lazy" decoding="async"></div><figcaption><b>During the stay</b>Today's weather and plan, with a quick way to log a wildlife sighting.</figcaption></figure><figure><div class="phone"><img src="/assets/img/guest-wild-780.webp" srcset="/assets/img/guest-wild-390.webp 390w, /assets/img/guest-wild-780.webp 780w" sizes="(min-width:1020px) 280px, (min-width:721px) 44vw, 80vw" width="780" height="1688" alt="Wildlife passport screen showing 7 of 23 animals found, with giraffe and plains zebra discoveries ticked off." loading="lazy" decoding="async"></div><figcaption><b>Wildlife passport</b>Guests tick off the animals they have seen and add their own photos, which stay on their phone.</figcaption></figure><figure><div class="phone"><img src="/assets/img/guest-extra-780.webp" srcset="/assets/img/guest-extra-390.webp 390w, /assets/img/guest-extra-780.webp 780w" sizes="(min-width:1020px) 280px, (min-width:721px) 44vw, 80vw" width="780" height="1688" alt="Extras screen listing things a guest can ask the host for: airport transfer, braai pack, a meal and a game drive." loading="lazy" decoding="async"></div><figcaption><b>Extras from the host</b>Guests ask for a transfer, a meal or a game drive. The request opens in WhatsApp or email and the host confirms.</figcaption></figure><figure><div class="phone"><img src="/assets/img/guest-memories-780.webp" srcset="/assets/img/guest-memories-390.webp 390w, /assets/img/guest-memories-780.webp 780w" sizes="(min-width:1020px) 280px, (min-width:721px) 44vw, 80vw" width="780" height="1688" alt="Trip memories card summarising a stay: two photos, 7 species, 7 sightings and 4 discovery badges." loading="lazy" decoding="async"></div><figcaption><b>Trip memories</b>At the end, the app makes a memories card on the guest's phone: a real image to keep or share.</figcaption></figure>
   </div>
 </dialog>
@@ -209,24 +224,24 @@
   <div class="wrap enq-grid">
     <div class="rv">
       <p class="kicker">Start a conversation</p>
-      <h2 class="h2" id="enq-h">Tell me about your lodge, or what you'd like it to do more easily.</h2>
-      <p class="lede">You don't need a brief, a budget or the right words. Tell me what's taking up your time, or what you'd like to be easier, and I'll take it from there.</p>
+      <h2 class="h2" id="enq-h">Tell us about your lodge, or what you'd like it to do more easily.</h2>
+      <p class="lede">You don't need a brief, a budget or the right words. Tell us what's taking up your time, or what you'd like to be easier, and we'll take it from there.</p>
       <ol class="next-list">
-        <li>I read your message myself and reply, usually the same business day.</li>
+        <li>One of us reads your message and replies, usually the same business day.</li>
         <li>We have a short conversation about how your business works today.</li>
-        <li>If there's a useful first improvement, you get a defined scope, price and timeline in writing. If not, I'll say so.</li>
+        <li>If there's a useful first improvement, you get a defined scope, price and timeline in writing. If not, we'll say so.</li>
       </ol>
       <p class="mail-line">Prefer email? Write to <a href="mailto:dave@apploading.co">dave@apploading.co</a>.</p>
     </div>
     <div class="rv"><form class="enq" id="guest-form" data-form="guest" action="mailto:dave@apploading.co" method="post" enctype="text/plain" aria-labelledby="guest-t">
-  <h3 id="guest-t">Tell me what's slowing you down</h3>
+  <h3 id="guest-t">Tell us what's slowing you down</h3>
   <p class="help">A rough description is enough. No technical words needed.</p>
   <div class="fld"><label for="guest-name">Your name</label><input id="guest-name" name="name" type="text" autocomplete="name" required></div>
   <div class="fld"><label for="guest-email">Email</label><input id="guest-email" name="email" type="email" autocomplete="email" inputmode="email" required></div>
   <div class="fld"><label for="guest-biz">Business name <span class="opt">(optional)</span></label><input id="guest-biz" name="business" type="text" autocomplete="organization"></div>
-  <div class="fld"><label for="guest-msg">What's taking up your time, or what would you like to improve?</label><textarea id="guest-msg" name="message" rows="5" required></textarea><p class="hint">A few rough lines is plenty. I'll ask the right questions.</p></div>
+  <div class="fld"><label for="guest-msg">What's taking up your time, or what would you like to improve?</label><textarea id="guest-msg" name="message" rows="5" required></textarea><p class="hint">A few rough lines is plenty. We'll ask the right questions.</p></div>
   <div class="hp" aria-hidden="true"><label>Leave this empty <input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
-  <button class="btn" type="submit">Send to Dave</button>
+  <button class="btn" type="submit">Send to us</button>
   <p class="enq-status" role="status" aria-live="polite"></p>
 </form></div>
   </div>
@@ -236,7 +251,7 @@
   <div class="wrap foot-in">
     <div>
       <p><strong style="color:var(--ink)">apploading.co</strong></p>
-      <p>Dave, independent builder. Cape Town, South Africa. Working with businesses locally and internationally.</p>
+      <p>Dave and Carina, apploading.co. Cape Town, South Africa. Working with businesses locally and internationally.</p>
       <p><a href="mailto:dave@apploading.co">dave@apploading.co</a></p>
     </div>
     <ul aria-label="Pages"><li><a href="/">Home</a></li><li><a href="/services/">Services</a></li><li><a href="/work/">Work</a></li><li><a href="/guest-app-for-lodges/">Customer apps</a></li><li><a href="/about/">About and contact</a></li></ul>
